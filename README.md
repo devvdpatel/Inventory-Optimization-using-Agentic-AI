@@ -41,8 +41,6 @@ One limitation worth knowing: shock detection is keyword based (`is_shock_intent
 
 ## Running it locally
 
-> **Needs confirmation.** The app has not been run end to end from this repository, because the data and the trained model are not included (see below). What has been checked: `requirements.txt` installs cleanly into a fresh Python environment, every backend module imports, and the AI Assistant page reads the API key from `.env` and shows an error when it is missing.
-
 ```bash
 git clone https://github.com/devvdpatel/Inventory-Optimization-using-Agentic-AI.git
 cd Inventory-Optimization-using-Agentic-AI
